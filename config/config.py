@@ -3,12 +3,9 @@ ROOT="D:/pythonfile/computerCrawerProject"
 
 #taobao login info
 TAOBAO_LOGIN_INFO={
-    'taobao_username':'tb697674707',
-    # 'taobao_username':'tb4128540008',
-    # 'taobao_username':'tb852730109',
-    'taobao_password':'taobao@lfl20250713'
-    # 'taobao_username':'tb355503880',
-    # 'taobao_password':'Ltw080871540'
+    'taobao_username':'your_taobao_account',
+    'taobao_password':'your_taobao_password'
+   
 }
 
 #database config info
